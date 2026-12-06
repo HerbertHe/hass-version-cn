@@ -1,67 +1,7 @@
-{
-  "channel": "dev",
-  "supervisor": "2026.12.1.dev0404",
-  "homeassistant": {
-    "default": "2027.1.0.dev202612050216",
-    "qemux86-64": "2027.1.0.dev202612050216",
-    "qemuarm-64": "2027.1.0.dev202612050216",
-    "generic-x86-64": "2027.1.0.dev202612050216",
-    "intel-nuc": "2027.1.0.dev202612050216",
-    "khadas-vim3": "2027.1.0.dev202612050216",
-    "raspberrypi3-64": "2027.1.0.dev202612050216",
-    "raspberrypi4-64": "2027.1.0.dev202612050216",
-    "raspberrypi5-64": "2027.1.0.dev202612050216",
-    "yellow": "2027.1.0.dev202612050216",
-    "green": "2027.1.0.dev202612050216",
-    "odroid-c2": "2027.1.0.dev202612050216",
-    "odroid-c4": "2027.1.0.dev202612050216",
-    "odroid-m1": "2027.1.0.dev202612050216",
-    "odroid-n2": "2027.1.0.dev202612050216"
-  },
-  "hassos": {
-    "ova": "19.0.dev20261202",
-    "rpi3-64": "19.0.dev20261202",
-    "rpi4-64": "19.0.dev20261202",
-    "rpi5-64": "19.0.dev20261202",
-    "yellow": "19.0.dev20261202",
-    "green": "19.0.dev20261202",
-    "odroid-c2": "19.0.dev20261202",
-    "odroid-c4": "19.0.dev20261202",
-    "odroid-m1": "19.0.dev20261202",
-    "odroid-m1s": "19.0.dev20261202",
-    "odroid-n2": "19.0.dev20261202",
-    "generic-x86-64": "19.0.dev20261202",
-    "generic-aarch64": "19.0.dev20261202",
-    "khadas-vim3": "19.0.dev20261202"
-  },
-  "hassos-upgrade": {
-    "15": "15.2",
-    "14": "15.2",
-    "13": "15.2",
-    "12": "15.2",
-    "11": "11.5",
-    "10": "10.5",
-    "9": "9.5",
-    "8": "8.5",
-    "7": "7.6",
-    "6": "6.6",
-    "5": "5.13",
-    "4": "4.20",
-    "3": "3.13"
-  },
-  "ota": "https://os-artifacts.home-assistant.io/{version}/{os_name}_{board}-{version}.raucb",
-  "cli": "2026.12.0.dev0401",
-  "dns": "2026.11.0.dev2501",
-  "audio": "2026.11.0.dev2601",
-  "multicast": "2026.11.0.dev2601",
-  "observer": "2026.10.0.dev0601",
-  "images": {
-    "core": "ghcr.nju.edu.cn/home-assistant/{machine}-homeassistant",
-    "supervisor": "docker.nju.edu.cn/herberthe0229/{arch}-hassio-supervisor",
-    "cli": "ghcr.nju.edu.cn/home-assistant/{arch}-hassio-cli",
-    "audio": "ghcr.nju.edu.cn/home-assistant/{arch}-hassio-audio",
-    "dns": "ghcr.nju.edu.cn/home-assistant/{arch}-hassio-dns",
-    "observer": "ghcr.nju.edu.cn/home-assistant/{arch}-hassio-observer",
-    "multicast": "ghcr.nju.edu.cn/home-assistant/{arch}-hassio-multicast"
-  }
-}
+<html>
+<head><title>500 Internal Server Error</title></head>
+<body>
+<center><h1>500 Internal Server Error</h1></center>
+<hr><center>nginx/1.17.10</center>
+</body>
+</html>
